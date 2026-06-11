@@ -1,5 +1,5 @@
 {
-  "name": "ngx-image-compress",
+  "name": "ng-image-compress",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -34,6 +34,7 @@
     "karma-coverage": "~2.1.0",
     "karma-jasmine": "~4.0.0",
     "karma-jasmine-html-reporter": "~1.7.0",
+    "ngx-image-compress": "^13.1.13",
     "typescript": "~4.5.2"
   }
 }
